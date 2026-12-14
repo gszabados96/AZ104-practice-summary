@@ -1,0 +1,13 @@
+﻿Name [displayName] Required,User name [userPrincipalName] Required,Initial password [passwordProfile] Required,Account enabled (true/false) [accountEnabled],First name [givenName],Last name [surname],Job title [jobTitle],Department [department],Usage location [usageLocation],Street address [streetAddress],State or province [state],Country or region [country],Office [officeLocation],City [city],ZIP or postal code [postalCode],Business phone [businessPhones],Mobile phone [mobilePhone]
+Chris Green,chris@cloudtest.com,P@ssw0rd!,true,Chris,Green,IT Security Specialist,IT,HU,,Pest,Hungarz,,Budapest,,,
+Veda Asenova,veda@cloudtest.com,P@ssw0rd!,true,Veda,Asenova,Software Developer,IT,HU,,Pest,Hungarz,,Budapest,,,
+Ariel Schafer,ariel@cloudtest.com,P@ssw0rd!,true,Ariel,Schafer,Software Developer,IT,HU,,Pest,Hungarz,,Budapest,,,
+Leachlainn Feng,Leachlainn@cloudtest.com,P@ssw0rd!,true,Leachlainn,Feng,Software engineer,IT,HU,,Pest,Hungarz,,Budapest,,,
+Behnaz Koziel,behnaz@cloudtest.com,P@ssw0rd!,true,Behnaz,Koziel,HR Generalist,HR,HU,,Pest,Hungarz,,Budapest,,,
+Stavroula Gelens,stavroula@cloudtest.com,P@ssw0rd!,true,Stavroula,Gelens,HR Generalist,HR,HU,,Pest,Hungarz,,Budapest,,,
+Alkaios Regenbogen,alkaios@cloudtest.com,P@ssw0rd!,true,Alkaios,Regenbogen,HR Manager,HR,HU,,Pest,Hungarz,,Budapest,,,
+Zayne Bogdanova,zayne@cloudtest.com,P@ssw0rd!,true,Zayne,Bogdanova,Finance Specialist,Finance,HU,,Pest,Hungarz,,Budapest,,,
+Mirka Acheson,mirka@cloudtest.com,P@ssw0rd!,true,Mirka,Acheson,Administrative Assistant,Finance,HU,,Pest,Hungarz,,Budapest,,,
+Jana Alma,jana@cloudtest.com,P@ssw0rd!,true,Jana,Alma,Payroll Specialist,Finance,HU,,Pest,Hungarz,,Budapest,,,
+Grethe Marques,gretha@cloudtest.com,P@ssw0rd!,true,Grethe,Marques,Chief,Other,HU,,Pest,Hungarz,,Budapest,,,
+Sunil Naggi,sunil@contoso.com,P@ssw0rd!,true,Sunil,Naggi,Executive Assistant,Other,HU,,Pest,Hungarz,,Budapest,,,
